@@ -7,8 +7,12 @@ const config = {
   tagline: 'Student Learning Program',
   favicon: 'img/favicon.svg',
 
-  url: 'https://example.com',
-  baseUrl: '/',
+  url: 'https://sir-eloyou.github.io',
+  baseUrl: '/flutter-android-program/',
+
+  organizationName: 'sir-eloyou',
+  projectName: 'flutter-android-program',
+  trailingSlash: true,
 
   onBrokenLinks: 'throw',
 
