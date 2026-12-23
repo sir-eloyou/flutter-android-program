@@ -19,6 +19,21 @@ const sidebars = {
   course: [
     'course/index',
     'course/project-track',
+    {
+      type: 'category',
+      label: 'Full Instructional Modules',
+      collapsed: true,
+      items: [
+        'lessons/index',
+        'lessons/week01',
+        'lessons/week02',
+        'lessons/week03',
+        'lessons/week04',
+        'lessons/week05',
+        'lessons/week06',
+        'lessons/week07',
+      ],
+    },
     week('01', 'Week 01: Flutter Foundations', ['course/week01/setup']),
     week('02', 'Week 02: Layouts and Widgets'),
     week('03', 'Week 03: State and Interactivity'),
